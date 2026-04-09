@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "spotme-mailbox",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "93dbfcab-7b04-4ae1-8fca-080374b9c186",
+			"database_name": "spotme-db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
